@@ -104,7 +104,7 @@ let
 in
 effectiveStdenv.mkDerivation (finalAttrs: {
   pname = "llama-cpp";
-  version = "1.1.0";
+  version = "1.1.1";
 
   __structuredAttrs = true;
   strictDeps = true;
